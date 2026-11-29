@@ -37,6 +37,7 @@
     "url": "https://github.com/stdlib-js/stdlib/issues"
   },
   "dependencies": {
+    "@stdlib/string-base-uppercase": "^1.0.1",
     "@stdlib/string-utf16-to-utf8-array": "^0.2.3"
   },
   "devDependencies": {
